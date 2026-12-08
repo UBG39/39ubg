@@ -151,32 +151,32 @@
   },
   {
     "id": 26,
-    "title": "Ship in a Bottle",
-    "image": "images/game-26.svg",
+    "title": "caT",
+    "image": "images/cat.jpg",
     "url": "games/game-26/index.html"
   },
   {
     "id": 27,
-    "title": "Sunken Treasure",
-    "image": "images/game-27.svg",
+    "title": "CaT",
+    "image": "images/cat.jpg",
     "url": "games/game-27/index.html"
   },
   {
     "id": 28,
-    "title": "Sailor's Quest",
-    "image": "images/game-28.svg",
+    "title": "cAt",
+    "image": "images/cat.jpg",
     "url": "games/game-28/index.html"
   },
   {
     "id": 29,
-    "title": "Island Tycoon",
-    "image": "images/game-29.svg",
+    "title": "Cat",
+    "image": "images/cat.jpg",
     "url": "games/game-29/index.html"
   },
   {
     "id": 30,
-    "title": "Jelly Garden",
-    "image": "images/game-30.svg",
+    "title": "CAT",
+    "image": "images/cat.jpg",
     "url": "games/game-30/index.html"
   }
 ]
